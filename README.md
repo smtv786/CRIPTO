@@ -1,0 +1,2 @@
+# CRIPTO
+For Cripto Mining 
